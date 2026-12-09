@@ -1,0 +1,34 @@
+name: Problema de tradução
+description: Relate texto em inglês, legenda ausente ou uma tradução que precisa de revisão.
+body:
+  - type: markdown
+    attributes:
+      value: Se o relato revelar a história, comece o título com **[SPOILER]** e deixe os detalhes nos campos abaixo.
+  - type: input
+    id: cena
+    attributes:
+      label: Cena, local ou menu
+      description: Indique onde o problema apareceu.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu?
+      description: Se for uma cena, diga se havia uma fala sem legenda ou uma inscrição em inglês dentro da imagem do vídeo.
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto exibido
+      description: Se apareceu algum texto, escreva como ele estava na tela.
+    validations:
+      required: false
+  - type: upload
+    id: captura
+    attributes:
+      label: Captura de tela
+      description: Anexe uma imagem da tela se ela ajudar a entender o problema.
+    validations:
+      required: false
